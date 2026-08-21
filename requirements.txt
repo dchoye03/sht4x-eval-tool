@@ -1,0 +1,7 @@
+PySide6-Essentials
+pyqtgraph
+numpy
+pyserial
+ftd2xx; platform_system == "Windows"
+pyftdi
+libusb-package
